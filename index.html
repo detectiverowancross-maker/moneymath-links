@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Math: Free Tools</title>
+<meta name="description" content="Free budget, debt, savings and growth spreadsheets from Money Math. Educational only, not financial advice.">
+<style>
+ :root {
+ --bg: #f6f7f4; --card: #ffffff; --ink: #1d2320; --muted: #5d6762;
+ --accent: #1f8a5b; --accent-ink: #ffffff; --line: #e2e6e1;
+ }
+ @media (prefers-color-scheme: dark) {
+ :root { --bg: #121614; --card: #1b201d; --ink: #eef2ee; --muted: #a3ada7; --accent: #3fbf86; --accent-ink: #0d1410; --line: #2a312d; }
+ }
+ * { box-sizing: border-box; }
+ body { margin: 0; background: var(--bg); color: var(--ink);
+ font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+ main { max-width: 480px; margin: 0 auto; padding: 32px 16px 40px; }
+ header { text-align: center; margin-bottom: 24px; }
+ .logo { width: 64px; height: 64px; border-radius: 50%; background: var(--accent); color: var(--accent-ink);
+ display: grid; place-items: center; margin: 0 auto 12px; font-weight: 800; font-size: 24px; }
+ h1 { font-size: 24px; margin: 0 0 4px; }
+ header p { margin: 0; color: var(--muted); }
+ ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+ a.tool { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border-radius: 14px;
+ background: var(--card); border: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+ a.tool:hover, a.tool:focus-visible { border-color: var(--accent); outline: none; }
+ .icon { font-size: 24px; width: 32px; text-align: center; flex: none; }
+ .text { flex: 1; min-width: 0; }
+ .name { font-weight: 650; display: block; }
+ .sub { color: var(--muted); font-size: 14px; }
+ .word { font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--accent);
+ border: 1px solid var(--accent); border-radius: 999px; padding: 2px 8px; flex: none; }
+ .how { margin: 24px 0 0; color: var(--muted); font-size: 14px; text-align: center; }
+ footer { margin-top: 24px; color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+<main>
+ <header>
+ <div class="logo" aria-hidden="true">$</div>
+ <h1>Money Math</h1>
+ <p>Free tools from the videos. Pick one, make a copy, fill in the yellow cells.</p>
+ </header>
+
+ <ul>
+ <li><a class="tool" href="https://docs.google.com/spreadsheets/d/1VhPHLfljRgmBYlzA0t_V2wzD8222aTbCJwCNH2Dn5XI/copy">
+ <span class="icon" aria-hidden="true">📊</span><span class="text"><span class="name">Budget Sheet (50/30/20)</span><span class="sub">See where every dollar goes</span></span><span class="word">BUDGET</span></a></li>
+ <li><a class="tool" href="https://docs.google.com/spreadsheets/d/1P_M7A2OclTPCukqxo5jHXwaMoio6mfYVvRzUKABNhgY/copy">
+ <span class="icon" aria-hidden="true">🔍</span><span class="text"><span class="name">Spending Leak Finder</span><span class="sub">What small charges cost per year</span></span><span class="word">TRACK</span></a></li>
+ <li><a class="tool" href="https://docs.google.com/spreadsheets/d/1RSIaFfI0aFkC-PFJzmvKgPvhjMScgN_FhD_2jYTPLKg/copy">
+ <span class="icon" aria-hidden="true">💳</span><span class="text"><span class="name">Debt Payoff Calculator</span><span class="sub">Snowball vs avalanche</span></span><span class="word">DEBT</span></a></li>
+ <li><a class="tool" href="https://docs.google.com/spreadsheets/d/1kOzy260TUH7JG71QAcJOu7IubD4ItOedJ0SCq6tm_HM/copy">
+ <span class="icon" aria-hidden="true">🐷</span><span class="text"><span class="name">Savings Tracker</span><span class="sub">52-week challenge and goals</span></span><span class="word">SAVE</span></a></li>
+ <li><a class="tool" href="https://docs.google.com/spreadsheets/d/1eV5Y5ilugj0IyqQYHXxAh65Kw0O83gxYGA07lIjuzOg/copy">
+ <span class="icon" aria-hidden="true">🛟</span><span class="text"><span class="name">Emergency Fund Calculator</span><span class="sub">Your target and how long it takes</span></span><span class="word">FUND</span></a></li>
+ <li><a class="tool" href="https://docs.google.com/spreadsheets/d/1jrBka8Fg3Hddab01hEUIKuEy5McrCwVkr1Dre4y2gLQ/copy">
+ <span class="icon" aria-hidden="true">📈</span><span class="text"><span class="name">Growth Calculator</span><span class="sub">Compound interest over time</span></span><span class="word">GROW</span></a></li>
+ <li><a class="tool" href="https://drive.google.com/file/d/1hCwdUnJxy2F0fuYejD_p0_dR1IEMhBg3/view">
+ <span class="icon" aria-hidden="true">✅</span><span class="text"><span class="name">Credit Score Checklist (PDF)</span><span class="sub">Save or print and tick the boxes</span></span><span class="word">CREDIT</span></a></li>
+ </ul>
+
+ <p class="how">The spreadsheets open as "Make a copy" in Google Sheets. You need a free Google account; your copy is private to you.</p>
+ <footer>Educational only. Not financial advice. Examples are hypothetical; use your own numbers.<br>Videos are narrated by an AI voice.</footer>
+</main>
+</body>
+</html>
